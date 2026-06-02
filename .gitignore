@@ -1,0 +1,7 @@
+﻿target/
+resources/library.db
+*.class
+*.iml
+.idea/
+.vscode/
+*.log
